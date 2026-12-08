@@ -1,0 +1,1 @@
+[Verein+](https://github.com/myMartek/VereinPlus) · [Neueste Version](https://github.com/myMartek/VereinPlus/releases/latest) · [iPhone-Beta](https://testflight.apple.com/join/TuswzVhd) · Fehler oder Wünsche: [Issues](https://github.com/myMartek/VereinPlus/issues)

@@ -1,0 +1,24 @@
+# Nächstes Spiel
+
+Alles für den nächsten Mannschaftskampf auf einer Seite – für dich persönlich.
+
+![Nächstes Spiel](images/naechstes-spiel.jpg)
+
+## Wer bin ich?
+
+Die Seite rechnet aus deiner Sicht. Oben rechts steht, wer du bist:
+- **Mit Synchronisierung** ist das das Mitglied, mit dem dein Zugang verknüpft ist.
+- **Ohne Synchronisierung** wählst du dich unter *Einstellungen → Dieses Gerät → Ich bin* aus. Das gilt nur auf diesem Gerät.
+
+## Was die Seite zeigt
+
+- **Termin und Gegner** mit Liga, Runde, Tabellenplatz des Gegners und **Heim** oder **Auswärts**. Mit den Pfeilen oben geht es zum übernächsten Spiel; die Kacheln darunter springen direkt zu einem Spieltag.
+- **Spielort** mit Adresse, Karte und Knöpfen für **Apple Karten** und **Google Maps**.
+- **Mein Brett:** an welchem Brett du voraussichtlich spielst – aus der Aufstellung, sonst aus deinem Rang in der Mannschaftsmeldung. Daneben deine **Farbe**: Die Gastmannschaft hat an den ungeraden Brettern Weiß.
+- **Ich spiele an Brett …:** Weißt du es besser, stellst du dein Brett selbst ein. Das gilt nur für dich (auf deinen Geräten) und erscheint nicht im Planer.
+- **Im Planer:** deine Zu- oder Absage für diesen Spieltag, mit Knopf zum [Planer](Spielplaene#aufstellungsplaner).
+- **Voraussichtlicher Gegner:** wer beim Gegner an deinem Brett und daneben erwartet wird – mit DWZ, Elo, Punkten der Saison und der Zahl bekannter FIDE-Partien. Ein Klick öffnet das [Gegnerprofil](FIDE-Partien).
+- **Gegner wählen:** Steht ein anderer Gegner fest, wählst du ihn selbst aus – sortiert nach der Rangliste der Mannschaftsmeldung, mit Brettern, an denen er bisher saß. Auch das gilt nur für dich.
+- **Tabelle** der Liga und die **anderen Begegnungen** dieses Spieltags.
+
+➡️ [Spielpläne und Planer](Spielplaene)

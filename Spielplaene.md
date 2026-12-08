@@ -1,0 +1,21 @@
+# Spielpläne und Planer
+
+![Spielpläne](images/spielplaene.jpg)
+
+**Aktualisieren** holt für alle Ligen, in denen eigene Mannschaften spielen, die Tabelle, den Spielplan, die Spielberichte je Brett und die Mannschaftsmeldungen – aus dem Ergebnisdienst des Landesverbands. Unterstützt sind derzeit **Baden, Hessen, Württemberg und Sachsen**; für andere Verbände nennt die App deren System.
+
+- **Reiter** oben: je Mannschaft oder alle zusammen.
+- **Nächste Spiele** mit Spielstätte, Heim oder Auswärts und dem Stand der Zusagen.
+- **Tabelle** mit der eigenen Mannschaft hervorgehoben.
+- **Spielplan:** nur die eigenen Spiele oder alle Spiele der Liga; ein Klick auf **Bericht** zeigt die Einzelergebnisse.
+- **Spielstätten:** Zu jeder Begegnung steht der Spielort aus der Vereinsseite beim Verband.
+
+## Aufstellungsplaner
+
+**Planen** öffnet den Planer für einen Spieltag:
+
+- Für jeden Spieler **Zusage** oder **Absage** festhalten. Mit Synchronisierung sehen alle sofort den aktuellen Stand.
+- Die App **schlägt die Aufstellung vor** – nach Rangfolge der Meldung und den Zusagen.
+- Die **Gegner-Vorschau** zeigt, wer beim Gegner bisher an welchem Brett saß, und den Spielort.
+
+➡️ [Mannschaftskämpfe](Mannschaftskaempfe)

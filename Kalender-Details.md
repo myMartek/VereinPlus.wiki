@@ -60,12 +60,22 @@ Der Kalender zählt Vereinsjubiläen genauso wie die [Ehrungen](Ehrungen-Details
 
 ## Export als Kalenderdatei
 
-- **Zeitraum:** ein Jahr ab dem Ersten des gezeigten Monats. Zeigst du den März 2026, reicht die Datei bis zum 1. März 2027.
+- **Zeitraum:** im Monat ein Jahr ab dem Ersten des gezeigten Monats. Zeigst du den März 2026, reicht die Datei bis zum 1. März 2027. In der Liste genau das gewählte Jahr, vom 1. Januar bis zum 31. Dezember.
 - **Inhalt:** nur die Arten mit Haken.
 - **Format:** iCalendar (ics). Der Dateiname lautet „Kalender“ mit dem Vereinsnamen, etwa „Kalender SC Musterstadt.ics“.
 - **Dauer:** Ein Spiel mit Uhrzeit dauert vier Stunden, ein Termin mit Uhrzeit zwei. Das Ende rutscht nie in den nächsten Tag. Geburtstage, Jubiläen und Einträge ohne Uhrzeit sind ganztägig.
-- **Uhrzeit:** Zeiten gelten als Ortszeit, ohne Zeitzone.
-- **Wiedererkennen:** Jeder Eintrag behält bei jedem Export dieselbe Kennung. Importierst du die Datei später erneut, kann dein Kalender die Einträge zuordnen, statt sie doppelt anzulegen.
+- **Uhrzeit:** Zeiten gelten als deutsche Ortszeit (Zeitzone Europe/Berlin, mit Sommerzeit); die Datei nennt die Zeitzone, damit auch Outlook die Zeiten richtig übernimmt.
+- **Wiedererkennen:** Jeder Eintrag behält bei jedem Export dieselbe Kennung. Apple- und Google-Kalender ordnen die Einträge beim erneuten Import damit zu. Outlook legt beim erneuten Import dagegen oft doppelte Einträge an; dort importierst du die Datei am besten in einen eigenen Kalender und löschst diesen vor dem nächsten Import.
+- **Outlook:** Die Datei hat die Angaben, die Outlook für mehrere Termine braucht. Importieren unter *Datei › Öffnen und exportieren › Importieren/Exportieren › iCalendar-Datei* (klassisches Outlook) oder *Kalender hinzufügen › Aus Datei hochladen* (neues Outlook). Ein Doppelklick auf die Datei öffnet sie in manchen Outlook-Versionen nur als Vorschau.
+
+## Kalender-Abo
+
+- **Link:** je Nutzer einer, beim Sync-Dienst des Vereins, etwa `https://…/kalender/<schlüssel>.ics`. Der Schlüssel ist lang und zufällig; wer ihn nicht kennt, kann den Kalender nicht abrufen. Falsche Schlüssel bremst der Dienst nach einigen Versuchen.
+- **Inhalt:** genau das, was der Nutzer in der App sieht. Ohne „Alle Mitgliederdaten sehen“ fehlen Geburtstage und Jubiläen, weil Geburts- und Eintrittsdatum dann nicht übertragen werden. Entzieht ein Admin den Kalender oder endet der Zugang, liefert der Link nichts mehr.
+- **Arten:** einzeln wählbar; zu Beginn Spiele und Termine.
+- **Zeitraum:** von zwei Monaten vor heute bis gut ein Jahr nach heute; er wandert jeden Tag mit.
+- **Aktualisierung:** Die Datei bittet Kalender-Apps, alle drei Stunden nachzusehen. Wie oft sie es tatsächlich tun, bestimmen die Apps; Outlook und Google-Kalender brauchen dafür manchmal mehrere Stunden.
+- **Format:** wie bei der Kalenderdatei, mit denselben Kennungen je Eintrag.
 
 ## Abgleich mit dem Kalender des Handys
 

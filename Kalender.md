@@ -14,6 +14,16 @@ Eine Monatsansicht mit allem, was im Verein ansteht:
 
 Der Kalender lässt sich als **Kalenderdatei** (ics) für Handy und Rechner exportieren. Auf dem iPhone und unter Android gleicht die App den Kalender auf Wunsch direkt mit dem Kalender des Handys ab (Android: siehe [Android](Android#kalender)); welche Arten (Spieltage, eigene Termine, Geburtstage, Jubiläen) dorthin gehen, wählst du selbst.
 
+## Kalender abonnieren
+
+Mit der [Synchronisierung](Synchronisierung) gibt es unter **Exportieren › Kalender abonnieren** einen eigenen Link für deinen Kalender (ab Version 2.12.2). Trägst du ihn in Outlook, Google- oder Apple-Kalender ein, holt sich dein Kalender neue, geänderte und gelöschte Einträge selbst – ohne erneuten Import und ohne doppelte Termine.
+
+- **Outlook:** *Kalender hinzufügen › Aus dem Internet abonnieren* (klassisches Outlook: *Kalender öffnen › Aus dem Internet*) und den Link einfügen. Der Vereinskalender erscheint als eigener Kalender; mit **Überlagern** stehen seine Einträge in derselben Ansicht wie dein Kalender.
+- **Google-Kalender:** am Rechner unter *Weitere Kalender › Per URL*; danach erscheint er auch in der Handy-App.
+- **Mac und iPhone:** „In Apple-Kalender abonnieren“ öffnet den Link direkt. Auf dem iPhone und unter Android kann die App den Kalender auch selbst abgleichen.
+
+Welche Arten im Abo stehen, wählst du dort; die Änderung gilt für den bestehenden Link. Der Link zeigt ohne Anmeldung, was du in der App siehst – gib ihn nicht weiter. Mit **Neuen Link erstellen** wird der alte ungültig, mit **Abo beenden** gibt es keinen mehr.
+
 🔍 [Details: wie die App rechnet](Kalender-Details)
 
 ➡️ [Nächstes Spiel](Naechstes-Spiel)

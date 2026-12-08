@@ -35,6 +35,10 @@ Links steht die Navigation, rechts der Inhalt. Mit **Cmd+K** (Mac) bzw. **Strg+K
 
 ![Die Mitgliederliste](images/mitglieder.jpg)
 
+## Die Anleitung in der App
+
+Diese Anleitung steht auch in der App: am Desktop unter **Anleitung** in der Seitenleiste, am iPhone unter **Mehr › Anleitung**. Das **?** oben rechts auf jeder Seite springt direkt zur passenden Stelle. Einmal geöffnete Seiten gibt es auch ohne Netz.
+
 ## Ausprobieren ohne echte Daten
 
 Wer die App erst kennenlernen will, kann einen erfundenen Beispielverein anlegen (dafür braucht es Node.js):

@@ -41,6 +41,17 @@ Der Kalender zählt Vereinsjubiläen genauso wie die [Ehrungen](Ehrungen-Details
 - **Jede Woche** wiederholt einen Termin im Abstand von sieben Tagen bis zum Datum unter „Bis“. Ist „Bis“ leer, endet die Reihe ein Jahr nach dem ersten Termin.
 - Ein Klick auf einen Termin öffnet ihn zum Bearbeiten. Ein Doppelklick auf einen Tag legt dort einen neuen an. Beides geht nur mit dem Recht, den Kalender zu bearbeiten.
 
+## Liste der eigenen Termine
+
+- Die Liste zeigt nur eigene Termine, keine Spiele, Geburtstage oder Jubiläen.
+- **Kommende** sind alle Termine ab heute. Eine wöchentliche Reihe zählt dazu, solange ihr letzter Tag nicht vorbei ist; sie steht als eine Zeile mit „ab …“ und „jede Woche bis …“.
+- **Vergangene** stehen mit dem jüngsten zuerst, **Alle** nach Datum.
+- Die Suche findet Titel, Ort, Notiz und Datum (etwa „14.01.“). Groß- und Kleinschreibung zählen nicht.
+- Ein Klick auf eine Zeile öffnet den Termin zum Bearbeiten.
+- Der Haken in der Kopfzeile wählt alle gezeigten Termine. „Löschen…“ fragt nach und nennt die ersten Termine beim Namen.
+- Vor dem Löschen mehrerer Termine legt die App den Stand von vorher im Datenordner unter „backups“ ab (Datei „termine-…-loeschen.json“).
+- Bearbeiten und Löschen gehen nur mit dem Recht, den Kalender zu bearbeiten.
+
 ## Reihenfolge und Anzeige
 
 - Die Woche beginnt am Montag.

@@ -8,6 +8,10 @@ Eine Monatsansicht mit allem, was im Verein ansteht:
 - **Geburtstage** und **Jubiläen**.
 - **Eigene Termine**, auch wöchentlich wiederkehrend (etwa der Vereinsabend).
 
+![Die Liste aller eigenen Termine](images/kalender-liste.jpg)
+
+Über **Monat | Liste** oben wechselst du zur **Liste** aller eigenen Termine (ab Version 2.11 in der Desktop-App; iPhone und Android folgen). Dort suchst du nach einem Termin, öffnest ihn per Klick zum Bearbeiten oder hakst mehrere an und löschst sie auf einmal. Einen ganzen Terminplan liest du unter [Import](Import#termine-aus-einer-pdf) aus einer PDF ein.
+
 Der Kalender lässt sich als **Kalenderdatei** (ics) für Handy und Rechner exportieren. Auf dem iPhone und unter Android gleicht die App den Kalender auf Wunsch direkt mit dem Kalender des Handys ab (Android: siehe [Android](Android#kalender)); welche Arten (Spieltage, eigene Termine, Geburtstage, Jubiläen) dorthin gehen, wählst du selbst.
 
 🔍 [Details: wie die App rechnet](Kalender-Details)

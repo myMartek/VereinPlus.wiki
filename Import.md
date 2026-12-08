@@ -10,6 +10,23 @@ Mitglieder kommen aus **Excel** oder **CSV** in die App, etwa aus einer bisherig
 
 Die Datei selbst wird nicht verändert und nicht verschickt. Vor dem Import legt die App eine Sicherung an.
 
+## Termine aus einer PDF
+
+![Vorschau beim Import von Terminen](images/import-termine.jpg)
+
+Den Terminplan fürs Halbjahr musst du nicht abtippen: Unter „PDF auswählen…“ liest die App die Termine aus einer **PDF**. Das geht ab Version 2.11 in der Desktop-App (Mac und Windows); iPhone und Android folgen.
+
+1. **Datei:** PDF auswählen.
+2. **Spalten prüfen:** Die App erkennt selbst, wo Datum, Uhrzeit, Ort und Titel stehen. Jede Zuordnung lässt sich ändern.
+3. **Vorschau:** Jeder Termin steht mit einem Haken da. Die App vergleicht ihn mit dem [Kalender](Kalender) und dem Spielplan:
+   - **neu** – steht noch nicht im Kalender, ist angehakt.
+   - **ähnlich vorhanden** – am selben Tag gibt es schon einen Termin mit ähnlichem Namen, nicht angehakt.
+   - **schon vorhanden** – am selben Tag gibt es denselben Termin oder ein Spiel im Spielplan, nicht angehakt.
+
+Der Haken entscheidet: mit Haken wird der Termin angelegt, ohne wird er übersprungen. Über das Filterfeld und „Alle auswählen“ oder „Keine“ nimmst du etwa alle Ferien-Einträge auf einmal heraus. Vor dem Import legt die App eine Sicherung der Termine an. Übernommene Termine änderst oder löschst du in der Liste des Kalenders.
+
+Eingescannte PDFs (ein Bild statt Text) lassen sich nicht einlesen.
+
 🔍 [Details: wie die App rechnet](Import-Details)
 
 ➡️ [Listen und Druck](Listen-und-Druck)

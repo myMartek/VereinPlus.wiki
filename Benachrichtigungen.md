@@ -23,7 +23,7 @@ Unter **Einstellungen › Benachrichtigungen** stehen eure Mannschaften, jeweils
 - **Alle Mannschaften** schaltet beides für jede Mannschaft ein, auch für künftige; praktisch für Mannschaftsführer und Vorstand.
 - Die Schalter gelten **nur für dieses Gerät**: Auf dem iPhone an, auf dem iPad aus geht.
 - Verlegte Begegnungen zählen beim Spieltag nicht mit; die Nachricht nennt sie („1 Spiel verlegt“).
-- Ändert sich ein Endstand nachträglich, kommt eine zweite Nachricht mit „Korrigiert:“.
+- Ändert sich ein Endstand nachträglich, kommt bis zu 7 Tage danach eine zweite Nachricht mit „Korrigiert:“.
 - **Antippen** öffnet die Spielpläne dieser Mannschaft.
 
 **iPhone und iPad:** Beim ersten Einschalten fragt iOS, ob die App Mitteilungen schicken darf. Die Nachrichten kommen als Push-Nachricht, auch wenn die App geschlossen ist.
@@ -38,6 +38,8 @@ Wer das Recht **Ergebnisse eintragen** hat, sieht bei den Spielplänen den Hinwe
 - **Verwerfen** behält euren Eintrag. Dieselbe Abweichung kommt dann nicht wieder; ändert der Verband erneut etwas, schon.
 - **Später** lässt alles offen.
 
-Auf Wunsch kommt dazu eine Nachricht (Schalter **Abweichende Ergebnisse** in den Benachrichtigungen).
+Dazu kommt eine Nachricht, sobald du Benachrichtigungen eingeschaltet hast (Schalter **Abweichende Ergebnisse**, von Anfang an an).
+
+🔍 [Details: wie die App rechnet](Benachrichtigungen-Details)
 
 ➡️ [Synchronisierung](Synchronisierung)

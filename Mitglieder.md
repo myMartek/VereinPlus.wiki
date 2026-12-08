@@ -6,7 +6,7 @@
 
 - **Reiter** oben: Mitglieder, Aktiv, Passiv, An-/Abmelden, Abgemeldet, Alle.
 - **Filter** nach Geschlecht, Alter, Funktion, Ort, Spielstärke, Vereinsjahren, Mannschaft und Kontakt; **Gruppieren** etwa nach Mannschaft oder Ort.
-- **Suche** nach Namen rechts oben.
+- **Suche** rechts oben: nach Namen, Funktion, Ort, E-Mail, Mitgliedsnummer, Straße und Postleitzahl.
 - **Verteiler** stellt die E-Mail-Adressen der gefilterten Mitglieder zum Kopieren zusammen.
 - **Neues Mitglied** legt einen Eintrag an.
 
@@ -25,5 +25,7 @@ Ein Klick auf eine Zeile öffnet das Mitglied.
 Alter und Vereinszugehörigkeit rechnet die App selbst aus. Die Liste der Funktionen lässt sich in den Einstellungen erweitern.
 
 Vor jedem Löschen legt die App eine Sicherung an.
+
+🔍 [Details: wie die App rechnet](Mitglieder-Details)
 
 ➡️ [DWZ](DWZ)

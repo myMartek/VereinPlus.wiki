@@ -2,10 +2,10 @@
 
 ![Spielpläne](images/spielplaene.jpg)
 
-**Aktualisieren** holt für alle Ligen, in denen eigene Mannschaften spielen, die Tabelle, den Spielplan, die Spielberichte je Brett und die Mannschaftsmeldungen – aus dem Ergebnisdienst des Landesverbands. Unterstützt sind derzeit **Baden, Hessen, Württemberg und Sachsen**; für andere Verbände nennt die App deren System.
+**Aktualisieren** holt für alle Ligen, in denen eigene Mannschaften spielen, die Tabelle, den Spielplan und die Mannschaftsmeldungen aus dem Ergebnisdienst des Landesverbands und prüft danach, ob es neue Einzelergebnisse gibt. Die Spielberichte aller Begegnungen der Liga (für den Ligavergleich) kommen dazu, sobald die Ligadaten einmal abgerufen sind. Unterstützt sind derzeit **Baden, Hessen, Württemberg und Sachsen**; für andere Verbände nennt die App deren System.
 
 - **Reiter** oben: je Mannschaft oder alle zusammen.
-- **Nächste Spiele** mit Spielstätte, Heim oder Auswärts und dem Stand der Zusagen.
+- **Nächste Spiele** (die nächsten vier) mit Spielstätte, Heim oder Auswärts und dem Stand der Zusagen.
 - **Tabelle** mit der eigenen Mannschaft hervorgehoben.
 - **Spielplan:** nur die eigenen Spiele oder alle Spiele der Liga; ein Klick auf **Bericht** zeigt die Einzelergebnisse.
 - **Spielstätten:** Zu jeder Begegnung steht der Spielort aus der Vereinsseite beim Verband.
@@ -21,5 +21,7 @@ Mit Synchronisierung holt der Sync-Dienst Spielpläne und Ergebnisse selbst: zwe
 - Für jeden Spieler **Zusage** oder **Absage** festhalten. Mit Synchronisierung sehen alle sofort den aktuellen Stand.
 - Die App **schlägt die Aufstellung vor** – nach Rangfolge der Meldung und den Zusagen.
 - Die **Gegner-Vorschau** zeigt, wer beim Gegner bisher an welchem Brett saß, und den Spielort.
+
+🔍 [Details: wie die App rechnet](Spielplaene-Details)
 
 ➡️ [Mannschaftskämpfe](Mannschaftskaempfe)

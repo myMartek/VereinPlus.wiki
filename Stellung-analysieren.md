@@ -25,4 +25,6 @@ Im Explorer zieht ein Klick auf eine Fortsetzung deren ersten Zug.
 
 Stockfish läuft vollständig auf dem Gerät. Die App nutzt die kleine „Lite“-Version; sie ist schwächer als das volle Stockfish, aber weit stärker als jeder Mensch.
 
+🔍 [Details: wie die App rechnet](Stellung-analysieren-Details)
+
 ➡️ [Einstellungen und Updates](Einstellungen)

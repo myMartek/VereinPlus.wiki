@@ -35,4 +35,6 @@ Jede Partie ist als **klassisch**, **Schnellschach** oder **Blitz** eingeordnet:
 
 Fehlt alles, gilt die Partie als „vermutlich klassisch“. Blitzpartien sind oft experimenteller – darum zeigt der Explorer, wie viele Partien einer Stellung schnell gespielt wurden.
 
+🔍 [Details: wie die App rechnet](FIDE-Partien-Details)
+
 ➡️ [Eröffnungen erkunden](Eroeffnungen-erkunden)

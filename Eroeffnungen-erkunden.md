@@ -24,4 +24,6 @@ Der Explorer zeigt, was ein Gegner in seinen Partien gespielt hat – Stellung f
 
 ![Der Explorer auf dem iPhone](images/ios-gegnerprofil.jpg)
 
+🔍 [Details: wie die App rechnet](Eroeffnungen-erkunden-Details)
+
 ➡️ [Stellung analysieren](Stellung-analysieren)

@@ -7,6 +7,10 @@ Für jedes Jahr listet die App **Vereinsjubiläen** (10, 20, 25, 30, 40 … Jahr
 - Ein Klick zeigt die **Urkunde** (A4, mit Vereinslogo und Schachmotiv). Jeder Text ist änderbar: Titel, Anlass, Text, Ort und Datum, Unterschriften.
 - **Eigene Urkunde** für andere Anlässe.
 - **PDF** oder **Drucken** für alle angehakten Urkunden auf einmal.
-- Das **Paket zur Versammlung** fasst Deckblatt, Anlagen und Ehrungsliste in einem PDF zusammen.
+- Das **Paket zur Versammlung** mit Deckblatt, Anlagen und Ehrungsliste steht unter [Listen und Druck](Listen-und-Druck).
+
+Ort und Unterzeichner merkt sich die App für alle Urkunden (Einstellungen › Urkunden-Vorgaben). Änderungen an einer einzelnen Urkunde und eigene Urkunden gelten nur, bis du die Seite verlässt – vorher drucken oder als PDF sichern.
+
+🔍 [Details: wie die App rechnet](Ehrungen-Details)
 
 ➡️ [Kalender](Kalender)

@@ -12,7 +12,7 @@ Die Einstellungen haben zwei Reiter: **Allgemein** und **[Synchronisierung](Sync
 
 Meist lädt ein Update **nur den App-Code** (unter 1 MB). Das ganze Programm (gut 100 MB) kommt nur, wenn sich Electron ändert, die Grundlage der Desktop-App. Startet eine neue Version nicht sauber, fällt die App von selbst auf die vorige zurück.
 
-Auf iPhone und iPad kommen Updates über TestFlight, siehe [iPhone und iPad](iPhone-und-iPad).
+Auf iPhone und iPad kommen Updates über TestFlight, siehe [iPhone und iPad](iPhone-und-iPad); unter Android über Google Play oder eine neue APK, siehe [Android](Android).
 
 ## Dieses Gerät
 

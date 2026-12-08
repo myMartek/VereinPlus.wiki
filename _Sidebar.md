@@ -3,6 +3,7 @@
 **Loslegen**
 - [Erste Schritte](Erste-Schritte)
 - [iPhone und iPad](iPhone-und-iPad)
+- [Android](Android)
 - [Synchronisierung](Synchronisierung)
 - [Benachrichtigungen](Benachrichtigungen)
 

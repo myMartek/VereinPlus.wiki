@@ -28,6 +28,8 @@ Unter **Einstellungen › Benachrichtigungen** stehen eure Mannschaften, jeweils
 
 **iPhone und iPad:** Beim ersten Einschalten fragt iOS, ob die App Mitteilungen schicken darf. Die Nachrichten kommen als Push-Nachricht, auch wenn die App geschlossen ist.
 
+**Android:** Beim ersten Einschalten fragt Android (ab Version 13), ob die App Mitteilungen schicken darf. Die Nachrichten kommen über Google als Push-Nachricht, auch wenn die App geschlossen ist.
+
 **Mac und Windows:** Die Nachricht erscheint als Mitteilung des Systems, solange die App läuft.
 
 ## Abweichende Ergebnisse bestätigen

@@ -40,4 +40,4 @@ Unter **Mehr › Einstellungen › Benachrichtigungen** lassen sich Nachrichten 
 
 Neue Versionen kommen über TestFlight, nicht über die App selbst. Sie bringen dieselben Funktionen wie die Desktop-Version.
 
-➡️ [Synchronisierung](Synchronisierung)
+➡️ [Android](Android)

@@ -7,6 +7,7 @@
 | **Mac** | macOS mit Apple-Chip oder Intel |
 | **Windows** | Windows 10 oder neuer, 64 Bit |
 | **iPhone oder iPad** | Über TestFlight, siehe [iPhone und iPad](iPhone-und-iPad) |
+| **Android-Handy** | Android 8 oder neuer, siehe [Android](Android) |
 | **Internet** | Für DWZ-Abgleich, Spielpläne, Karten und Updates. Alles andere geht auch offline. |
 
 ## Installieren
@@ -37,7 +38,7 @@ Links steht die Navigation, rechts der Inhalt. Mit **Cmd+K** (Mac) bzw. **Strg+K
 
 ## Die Anleitung in der App
 
-Diese Anleitung steht auch in der App: am Desktop unter **Anleitung** in der Seitenleiste, am iPhone unter **Mehr › Anleitung**. Das **?** oben rechts auf jeder Seite springt direkt zur passenden Stelle. Einmal geöffnete Seiten gibt es auch ohne Netz.
+Diese Anleitung steht auch in der App: am Desktop unter **Anleitung** in der Seitenleiste, am iPhone und unter Android unter **Mehr › Anleitung**. Das **?** oben rechts auf jeder Seite springt direkt zur passenden Stelle. Einmal geöffnete Seiten gibt es auch ohne Netz.
 
 ## Ausprobieren ohne echte Daten
 

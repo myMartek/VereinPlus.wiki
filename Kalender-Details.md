@@ -56,13 +56,14 @@ Der Kalender zählt Vereinsjubiläen genauso wie die [Ehrungen](Ehrungen-Details
 - **Uhrzeit:** Zeiten gelten als Ortszeit, ohne Zeitzone.
 - **Wiedererkennen:** Jeder Eintrag behält bei jedem Export dieselbe Kennung. Importierst du die Datei später erneut, kann dein Kalender die Einträge zuordnen, statt sie doppelt anzulegen.
 
-## Abgleich mit dem iPhone-Kalender
+## Abgleich mit dem Kalender des Handys
 
-- Die App legt einen eigenen Kalender an, wenn möglich in iCloud. Andere Kalender und Termine fasst sie nie an.
+- Die App legt einen eigenen Kalender an: auf dem iPhone wenn möglich in iCloud, unter Android unter einem eigenen Konto „Verein+“ nur auf dem Handy. Andere Kalender und Termine fasst sie nie an.
 - Der Abgleich geht nur in eine Richtung: von der App in den Kalender.
 - **Zeitraum:** ab einem Monat vor heute bis zwölf Monate nach heute.
 - **Arten:** einzeln wählbar. Am Anfang sind Spiele und Termine eingeschaltet.
 - Die Einstellungen gelten je Gerät.
+- **Wann:** bei jeder Änderung, beim Start der App und beim Zurückkehren in die App; im Hintergrund nicht.
 
 Beispiel: Der SC Musterstadt trägt den Vereinsabend jeden Freitag um 19:30 Uhr ein, „Bis“ bleibt leer. Im Kalender erscheint er ein Jahr lang an jedem Freitag. In der Kalenderdatei geht jeder Abend von 19:30 bis 21:30 Uhr.
 

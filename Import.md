@@ -14,7 +14,7 @@ Die Datei selbst wird nicht verändert und nicht verschickt. Vor dem Import legt
 
 ![Vorschau beim Import von Terminen](images/import-termine.jpg)
 
-Den Terminplan fürs Halbjahr musst du nicht abtippen: Unter „PDF auswählen…“ liest die App die Termine aus einer **PDF**. Das geht ab Version 2.11 in der Desktop-App (Mac und Windows); iPhone und Android folgen.
+Den Terminplan fürs Halbjahr musst du nicht abtippen: Unter „PDF auswählen…“ liest die App die Termine aus einer **PDF**. Das geht in der Desktop-App (Mac und Windows) ab Version 2.11, auf iPhone, iPad und Android ab Version 2.12.
 
 1. **Datei:** PDF auswählen.
 2. **Spalten prüfen:** Die App erkennt selbst, wo Datum, Uhrzeit, Ort und Titel stehen. Jede Zuordnung lässt sich ändern.

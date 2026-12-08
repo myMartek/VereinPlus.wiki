@@ -23,4 +23,4 @@ Die Seite rechnet aus deiner Sicht. Oben rechts steht, wer du bist:
 
 🔍 [Details: wie die App rechnet](Naechstes-Spiel-Details)
 
-➡️ [Spielpläne und Planer](Spielplaene)
+➡️ [Für mich](Fuer-mich)

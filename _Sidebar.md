@@ -18,6 +18,7 @@
 
 **Spielbetrieb**
 - [Nächstes Spiel](Naechstes-Spiel)
+- [Für mich](Fuer-mich)
 - [Spielpläne und Planer](Spielplaene)
 - [Mannschaftskämpfe](Mannschaftskaempfe)
 - [Statistiken](Statistiken)

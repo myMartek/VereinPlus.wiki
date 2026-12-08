@@ -16,6 +16,8 @@ Der Kalender lässt sich als **Kalenderdatei** (ics) für Handy und Rechner expo
 
 ## Kalender abonnieren
 
+![Kalender abonnieren](images/kalender-abo.jpg)
+
 Mit der [Synchronisierung](Synchronisierung) gibt es unter **Exportieren › Kalender abonnieren** einen eigenen Link für deinen Kalender (ab Version 2.12.2). Trägst du ihn in Outlook, Google- oder Apple-Kalender ein, holt sich dein Kalender neue, geänderte und gelöschte Einträge selbst – ohne erneuten Import und ohne doppelte Termine.
 
 - **Outlook:** *Kalender hinzufügen › Aus dem Internet abonnieren* (klassisches Outlook: *Kalender öffnen › Aus dem Internet*) und den Link einfügen. Der Vereinskalender erscheint als eigener Kalender; mit **Überlagern** stehen seine Einträge in derselben Ansicht wie dein Kalender.

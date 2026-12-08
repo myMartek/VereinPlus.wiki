@@ -21,7 +21,7 @@ Die APK aktualisiert sich nicht selbst: Für eine neue Version die neue APK gena
 
 ## Aufbau
 
-Unten stehen die Reiter **Übersicht**, **Nächstes Spiel**, **Mitglieder**, **Spielpläne** und **Mehr**. Unter **Mehr** liegen alle übrigen Seiten, etwa DWZ, Mannschaftskämpfe, Statistiken, FIDE-Partien, Kalender, Ehrungen, Listen, Import, Einstellungen und diese Anleitung. Die Lupe oben in **Mehr** sucht über alles. Die **Zurück**-Geste schließt Detailseiten und Dialoge.
+Unten stehen die Reiter **Übersicht**, **Nächstes Spiel**, **Für mich**, **Mitglieder** und **Mehr**. Unter **Mehr** liegen alle übrigen Seiten, etwa Spielpläne, DWZ, Mannschaftskämpfe, Statistiken, FIDE-Partien, Kalender, Ehrungen, Listen, Import, Einstellungen und diese Anleitung. Die Lupe oben in **Mehr** sucht über alles. Die **Zurück**-Geste schließt Detailseiten und Dialoge.
 
 ## Mit dem Verein verbinden
 

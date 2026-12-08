@@ -1,5 +1,7 @@
 # Für mich
 
+![„Für mich“ in der Desktop-App](images/fuer-mich.jpg)
+
 „Für mich“ ist deine persönliche Seite: alles über dich als Spieler auf einen Blick. Sie gilt für das Mitglied, das unter **Ich bin** eingestellt ist (oben auf der Seite, in den Einstellungen oder unter [Nächstes Spiel](Naechstes-Spiel)). Ohne „Ich bin“ fragt die Seite zuerst, wer du bist.
 
 ## Was du siehst

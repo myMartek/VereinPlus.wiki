@@ -27,12 +27,13 @@ Diese Seite ergänzt [Kalender](Kalender) für alle, die genauer wissen wollen, 
 
 ## Jubiläen
 
-- Es zählen alle Mitglieder außer „abmelden“ und „abgemeldet“.
-- Ein Jubiläum gibt es bei 10, 20, 25, 30, 40, 50, 60, 70, 75 und 80 Jahren seit dem Eintrittsjahr.
-- Der Eintrag steht am Jahrestag des Eintritts.
-- Wer einen Austritt eingetragen hat, bekommt im Kalender kein Jubiläum, auch nach einem Wiedereintritt nicht.
+Der Kalender zählt Vereinsjubiläen genauso wie die [Ehrungen](Ehrungen-Details):
 
-Die Seite [Ehrungen](Ehrungen) rechnet anders: Dort zählen nur aktive und passive Mitglieder, und nach einer Unterbrechung zählen die Jahre vor dem Austritt plus die seit dem Wiedereintritt.
+- Es zählen nur Mitglieder mit dem Status **aktiv** oder **passiv**.
+- Ein Jubiläum gibt es bei 10, 20, 25, 30, 40, 50, 60, 70, 75 und 80 Jahren, gerechnet nach Kalenderjahren.
+- Nach einer **Unterbrechung** zählen die Jahre bis zum Austritt plus die Jahre seit dem Wiedereintritt.
+- Bei Austritt ohne Wiedereintritt oder ohne Eintrittsdatum gibt es kein Jubiläum.
+- Der Eintrag steht am Jahrestag des Eintritts, nach einer Unterbrechung am Jahrestag des Wiedereintritts.
 
 ## Eigene Termine
 

@@ -4,6 +4,7 @@
 - [Erste Schritte](Erste-Schritte)
 - [iPhone und iPad](iPhone-und-iPad)
 - [Synchronisierung](Synchronisierung)
+- [Benachrichtigungen](Benachrichtigungen)
 
 **Verein**
 - [Übersicht](Uebersicht)

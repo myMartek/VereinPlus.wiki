@@ -21,6 +21,12 @@ Die App holt öffentliche Daten. **Mitgliederdaten schickt sie an keinen dieser 
 | GitHub | Updates; Stockfish, nur nach Rückfrage |
 | Sync-Dienst | Synchronisierung und FIDE-Partien, nur wenn eingerichtet |
 
+## Benachrichtigungen
+
+- Wer Benachrichtigungen einschaltet, hinterlegt beim Sync-Dienst seine Schalter und bei iPhone und iPad eine **Push-Kennung**: die Adresse des Geräts bei Apples Push-Dienst. Sie verrät keinen Namen, gehört aber zu einem Gerät. Wird das Gerät abgemeldet, ist sie weg.
+- Die Nachrichten laufen über **Apple**. Sie enthalten nur öffentliche Verbandsdaten: Mannschaften, Ergebnisse, Tabellenplatz. Keine Spielernamen, keine Mitgliederdaten.
+- Der Sync-Dienst ruft dafür selbst beim Ergebnisdienst des Verbands ab, wie sonst die App.
+
 ## Partien
 
 Die [FIDE-Partien](FIDE-Partien) stammen aus öffentlichen Sammlungen: der LumbrasGigabase (CC BY-NC 4.0) und den Übertragungen auf Lichess (CC BY-SA 4.0). Es sind Turnierpartien, die bereits veröffentlicht sind.

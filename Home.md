@@ -20,4 +20,4 @@ Es gibt sie für **macOS**, **Windows** und **iPhone/iPad**. Jedes Gerät kann f
 
 Alle Bilder in dieser Anleitung zeigen den erfundenen Beispielverein „SC Musterstadt“. Namen, Vereine und Partien sind ausgedacht.
 
-Diese Anleitung beschreibt **Version 2.8**.
+Diese Anleitung beschreibt **Version 2.9**.

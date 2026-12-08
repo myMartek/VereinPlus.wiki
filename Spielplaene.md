@@ -10,6 +10,10 @@
 - **Spielplan:** nur die eigenen Spiele oder alle Spiele der Liga; ein Klick auf **Bericht** zeigt die Einzelergebnisse.
 - **Spielstätten:** Zu jeder Begegnung steht der Spielort aus der Vereinsseite beim Verband.
 
+## Von selbst aktuell
+
+Mit Synchronisierung holt der Sync-Dienst Spielpläne und Ergebnisse selbst: zweimal am Tag und am Spieltag alle 5 Minuten. Oben steht dann „Stand … · vom Sync-Dienst“. Weicht ein Ergebnis beim Verband ab, erscheint hier ein Hinweis zum Prüfen. Mehr dazu unter [Benachrichtigungen](Benachrichtigungen).
+
 ## Aufstellungsplaner
 
 **Planen** öffnet den Planer für einen Spieltag:

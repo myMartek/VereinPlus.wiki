@@ -32,6 +32,10 @@ Im Gegnerprofil und beim Durchspielen einer Partie zieht man durch **Antippen** 
 
 <img src="images/ios-gegnerprofil.jpg" width="250" alt="Gegnerprofil auf dem iPhone">
 
+## Push-Nachrichten
+
+Unter **Mehr › Einstellungen › Benachrichtigungen** lassen sich Nachrichten zum Spieltag einschalten: wenn alle Ergebnisse einer Liga da sind und wenn euer Endstand gemeldet ist. Siehe [Benachrichtigungen](Benachrichtigungen).
+
 ## Updates
 
 Neue Versionen kommen über TestFlight, nicht über die App selbst. Sie bringen dieselben Funktionen wie die Desktop-Version.

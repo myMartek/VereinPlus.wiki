@@ -23,6 +23,10 @@ Auf iPhone und iPad kommen Updates über TestFlight, siehe [iPhone und iPad](iPh
 - **Speicherort:** der Ordner, in dem alle Daten als JSON-Dateien liegen. **Speicherort ändern…** verschiebt sie; liegt im neuen Ordner schon ein Bestand, fragt die App, ob sie ihn verwenden oder überschreiben soll.
 - **Ordner öffnen** zeigt ihn im Finder bzw. Explorer.
 
+## Benachrichtigungen
+
+Nur mit Synchronisierung: je Mannschaft „Spieltag komplett“ und „Unser Ergebnis“, gilt für dieses Gerät. Siehe [Benachrichtigungen](Benachrichtigungen).
+
 ## Automatisches Backup
 
 Die App sichert alle Vereinsdaten und das Logo als ZIP-Datei. Die Prüfung läuft beim Start und stündlich.
@@ -34,6 +38,8 @@ Die App sichert alle Vereinsdaten und das Logo als ZIP-Datei. Die Prüfung läuf
 ## Verein
 
 Name, Vereinsnummer (ZPS), Landesverband und Logo. Das Logo erscheint auf Listen und Urkunden.
+
+Mit Synchronisierung steht hier auch **Spielpläne automatisch abrufen**: Der Sync-Dienst holt Spielpläne und Ergebnisse selbst (zweimal täglich, am Spieltag alle 5 Minuten).
 
 ## Funktionen im Verein
 

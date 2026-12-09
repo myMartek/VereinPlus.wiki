@@ -4,15 +4,15 @@ Spielpläne, Tabellen und Spielberichte liest die App bei den Ergebnisdiensten d
 
 <img src="images/ligen-karte.png" width="560" alt="Deutschlandkarte: wo die App Ligadaten lesen kann">
 
-**Grün:** läuft. **Gelb:** dort gibt es keinen Dienst, den die App lesen kann. **Rot:** der Verband sperrt das automatische Lesen; die Freigabe ist angefragt. Hamburg ist gestreift: die Landesliga geht, die Hamburger Mannschaftsmeisterschaft noch nicht.
+**Grün:** läuft. **Gelb:** für diese Bezirke haben wir keinen Ergebnisdienst gefunden, den die App lesen kann (Südwestfalen, Bezirk München, Niederbayern). **Rot:** der Verband sperrt das automatische Lesen, die Freigabe ist angefragt (Pfalz und Rheinhessen). Hamburg ist gestreift: die Landesliga geht, die Hamburger Mannschaftsmeisterschaft noch nicht.
 
-In den Verbänden ohne nuLiga kommen dazu die Bundesligen, die Oberligen und die Frauenligen aus dem Ergebnisdienst des Deutschen Schachbunds. In Baden, Hessen, Württemberg und Sachsen liest die App nur nuLiga; Mannschaften in den Bundesligen (in Sachsen auch in der Oberliga Ost) fehlen dort noch. Die [DWZ](DWZ) kommt für alle Verbände aus dem Download des Deutschen Schachbunds.
+In allen Verbänden kommen die Bundesligen und die Frauenligen dazu, ebenso die Oberligen, die nicht im System des Landesverbands stehen (etwa die Oberliga Ost für Sachsen). Sie stehen im Ergebnisdienst des Deutschen Schachbunds. Die [DWZ](DWZ) kommt für alle Verbände aus dem Download des Deutschen Schachbunds.
 
 ## Je Landesverband
 
 | Landesverband | Quelle | Stand |
 |---|---|---|
-| Baden, Hessen, Württemberg, Sachsen | nuLiga | alle Ligen, mit Mannschaftsmeldungen und Spielstätten |
+| Baden, Hessen, Württemberg, Sachsen | nuLiga; Bundesligen, Frauenligen und (Sachsen) Oberliga Ost im DSB-Ergebnisdienst | alle Ligen, mit Mannschaftsmeldungen und Spielstätten |
 | Bayern | Ligamanager des Bayerischen Schachbunds; Oberliga und Landesligen im DSB-Ergebnisdienst | alles außer dem **Bezirk München** und **Niederbayern**, die eigene Seiten haben |
 | Berlin | Chess League Manager des Berliner Schachverbands | alle Ligen |
 | Brandenburg | schachligen.de | alle Ligen auf Landesebene |
@@ -27,7 +27,7 @@ Was die App je Liga bekommt, hängt vom Dienst ab: Tabelle, Spielplan und Spielb
 ## Was die App dafür braucht
 
 - **Vereinsnummer und Landesverband** in den [Einstellungen](Einstellungen#verein). Am einfachsten über **Verein suchen**.
-- **Den Vereinsnamen, wie ihn der Verband schreibt.** Der DSB-Ergebnisdienst, der bayerische Ligamanager und schachligen.de nennen keine Vereinsnummer. Die App erkennt den Verein dort am Namen und prüft, ob die Aufstellungen zu euren Mitgliedern passen. **Verein suchen** übernimmt den richtigen Namen.
+- **Den Vereinsnamen, wie ihn der Verband schreibt.** Der DSB-Ergebnisdienst (also auch die Bundesligen), der bayerische Ligamanager und schachligen.de nennen keine Vereinsnummer. Die App erkennt den Verein dort am Namen und prüft, ob die Aufstellungen zu euren Mitgliedern passen. **Verein suchen** übernimmt den richtigen Namen.
 
 ## Wie oft die App liest
 

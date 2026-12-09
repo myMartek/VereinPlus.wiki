@@ -4,7 +4,7 @@ Diese Seite ergänzt [Spielpläne und Planer](Spielplaene) für alle, die genaue
 
 ## Was „Aktualisieren“ beim Verband liest
 
-Der Ergebnisdienst hat keine offene Schnittstelle. Die App liest seine öffentlichen Seiten, mit einer kurzen Pause zwischen zwei Abrufen.
+Der Ergebnisdienst hat keine offene Schnittstelle. Die App liest seine öffentlichen Seiten, mit einer kurzen Pause zwischen zwei Abrufen. Welcher Dienst für welchen Verband gilt, steht unter [Ligadaten](Ligadaten). Die Schritte unten beschreiben nuLiga; bei den anderen Diensten ist es ähnlich, nur holt die App selten wechselnde Seiten (Vereinslisten, Mannschaften, Spielstätten) höchstens einmal pro Woche.
 
 1. **Verein:** Suche über die Vereinsnummer aus den Einstellungen. Den Landesverband nimmt die App aus den Einstellungen, sonst aus dem ersten Zeichen der Vereinsnummer.
 2. **Ligen:** Aus „Mannschaften und Ligeneinteilung“ kommt je eigene Mannschaft ihre Liga.

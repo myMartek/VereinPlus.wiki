@@ -2,7 +2,7 @@
 
 ![Spielpläne](images/spielplaene.jpg)
 
-**Aktualisieren** holt für alle Ligen, in denen eigene Mannschaften spielen, die Tabelle, den Spielplan und die Mannschaftsmeldungen aus dem Ergebnisdienst des Landesverbands und prüft danach, ob es neue Einzelergebnisse gibt. Die Spielberichte aller Begegnungen der Liga (für den Ligavergleich) kommen dazu, sobald die Ligadaten einmal abgerufen sind. Unterstützt sind derzeit **Baden, Hessen, Württemberg und Sachsen**; für andere Verbände nennt die App deren System.
+**Aktualisieren** holt für alle Ligen, in denen eigene Mannschaften spielen, die Tabelle, den Spielplan und die Mannschaftsmeldungen aus dem Ergebnisdienst des Landesverbands und prüft danach, ob es neue Einzelergebnisse gibt. Die Spielberichte aller Begegnungen der Liga (für den Ligavergleich) kommen dazu, sobald die Ligadaten einmal abgerufen sind. Welche Verbände und Bezirke die App lesen kann, zeigt die Karte unter [Ligadaten](Ligadaten); wo etwas fehlt, nennt die App es.
 
 - **Reiter** oben: je Mannschaft oder alle zusammen.
 - **Nächste Spiele** (die nächsten vier) mit Spielstätte, Heim oder Auswärts und dem Stand der Zusagen.

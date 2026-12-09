@@ -42,7 +42,7 @@ Auf iPhone und iPad liegen die Backups im Ordner der App, sichtbar in der Dateie
 ## Verein
 
 - **Verein suchen** füllt Name, Vereinsnummer (ZPS) und Landesverband aus der Vereinsliste des Schachbunds; die Felder lassen sich auch von Hand ausfüllen.
-- **Landesverband (LV)**, die erste Stelle der Vereinsnummer: bestimmt, welche DWZ-Liste die App lädt und wo sie Spielpläne und Ergebnisse abruft.
+- **Landesverband (LV)**, die erste Stelle der Vereinsnummer: bestimmt, welche DWZ-Liste die App lädt und wo sie Spielpläne und Ergebnisse abruft (siehe [Ligadaten](Ligadaten)).
 - **Gründungsdatum** erscheint in der [Übersicht](Uebersicht).
 - **Mitgliederzahlen vollständig ab Jahr:** ab wann Ein- und Austritte vollständig erfasst sind; die Diagramme der Übersicht beginnen frühestens mit diesem Jahr, siehe [Übersicht: Details](Uebersicht-Details).
 - **Logo** erscheint auf Listen und Urkunden.

@@ -21,6 +21,7 @@
 - [Für mich](Fuer-mich)
 - [Spielpläne und Planer](Spielplaene)
 - [Mannschaftskämpfe](Mannschaftskaempfe)
+- [Ligadaten nach Verband](Ligadaten)
 - [Statistiken](Statistiken)
 
 **Gegner vorbereiten**

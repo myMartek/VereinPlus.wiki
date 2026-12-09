@@ -17,7 +17,7 @@ Die App holt öffentliche Daten. **Mitgliederdaten schickt sie an keinen dieser 
 | Dienst | Wofür |
 |---|---|
 | Deutscher Schachbund (`schachbund.de`) | DWZ-Liste und Vereinssuche |
-| Ergebnisdienst des Landesverbands (`*.liga.nu`) | Spielpläne, Tabellen, Spielberichte, Mannschaftsmeldungen |
+| Ergebnisdienste der Verbände (nuLiga `*.liga.nu`, DSB-Ergebnisdienst, Chess League Manager der Verbände, Ligensystem des Niedersächsischen Schachverbands, Ligamanager des Bayerischen Schachbunds, schachligen.de, ergebnisdienst.net; siehe [Ligadaten](Ligadaten)) | Spielpläne, Tabellen, Spielberichte, Mannschaftsmeldungen |
 | OpenStreetMap | Adressen der Spielstätten und Kartenbilder |
 | GitHub | Updates, die Anleitung in der App (aus dem Wiki); Stockfish, nur nach Rückfrage |
 | Sync-Dienst | Synchronisierung und FIDE-Partien, nur wenn eingerichtet |

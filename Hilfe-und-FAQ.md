@@ -36,7 +36,7 @@ Unter **Einstellungen → Automatisches Backup** einen früheren Stand wählen. 
 ## Spielbetrieb
 
 **Spielpläne zeigt „kein Ergebnisdienst“.**
-Die App kennt den Ergebnisdienst der Landesverbände Baden, Hessen, Württemberg und Sachsen. Für andere Verbände fehlt die Anbindung noch.
+Welche Verbände und Bezirke die App lesen kann, zeigt [Ligadaten](Ligadaten). Fehlen trotzdem Ligen, unter [Einstellungen](Einstellungen#verein) Vereinsnummer, Landesverband und Vereinsnamen prüfen, am besten über **Verein suchen**.
 
 **Bei FIDE-Partien steht nichts.**
 Die Partien kommen über den Sync-Dienst. Ohne Synchronisierung gibt es sie nicht. Mit Synchronisierung erst einmal unter [Spielpläne](Spielplaene) aktualisieren; daraus weiß der Dienst, welche Spieler zu euren Ligen gehören.

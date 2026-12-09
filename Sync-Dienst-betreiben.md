@@ -29,6 +29,7 @@ npm run build:server && docker build -f server/Dockerfile -t mitglieder-sync ser
 | `SCHEDULE_AUTO` | `1` | `0` schaltet den Spielplan-Dienst ab (Abruf beim Verband und Benachrichtigungen) |
 | `APNS_KEY_FILE`, `APNS_KEY_ID`, `APNS_TEAM_ID`, `APNS_TOPIC` | leer | Schlüssel aus dem Apple-Entwicklerkonto für Push an iPhone und iPad; ohne bekommen iPhone und iPad keine Mitteilungen |
 | `FCM_SERVICE_ACCOUNT_FILE` | leer | Dienstkonto-Schlüssel (JSON) des Firebase-Projekts für Push an Android; ohne bekommen Android-Handys keine Mitteilungen |
+| `NODE_EXTRA_CA_CERTS` | leer | Für Vereine aus Brandenburg: Pfad zum Zwischenzertifikat „RapidSSL TLS RSA CA G1“ von DigiCert (`https://cacerts.digicert.com/RapidSSLTLSRSACAG1.crt.pem`). schachligen.de liefert es nicht mit, ohne schlägt dort der Abruf fehl |
 
 ## Die App auf den eigenen Dienst zeigen
 

@@ -8,6 +8,7 @@ Eine Mitgliederverwaltung enthält personenbezogene Daten. Diese Seite sagt, wo 
 - **Mit Synchronisierung** liegen sie zusätzlich auf dem [Sync-Dienst](Sync-Dienst-betreiben) und auf jedem verbundenen Gerät, jeweils nur so weit, wie die Rechte des Nutzers reichen.
 - **Wer den Sync-Dienst betreibt, kann die Daten lesen.** Er sollte daher dem Verein oder einem Vereinsmitglied gehören.
 - **Private Einträge** (etwa an welchem Brett ich spiele) gehen nur an die eigenen Geräte, nicht an andere Nutzer und nicht an Admins.
+- **Löschen:** Jeder Nutzer kann seinen Zugang beim Sync-Dienst selbst löschen, Admins den ganzen Verein; siehe [Zugang oder Verein löschen](Synchronisierung#zugang-oder-verein-löschen). Die Daten auf dem eigenen Gerät löscht man, indem man die App entfernt.
 
 ## Welche Dienste die App abfragt
 

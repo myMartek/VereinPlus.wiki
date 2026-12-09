@@ -72,9 +72,22 @@ Ist bei manchen Nutzern eine Gruppe von Hand gesetzt, die sich ohnehin aus der F
 
 Oben in **Einstellungen → Synchronisierung** stehen der **Zustand** (etwa „Verbunden, alles abgeglichen“), **Angemeldet als** und die eigenen Rechte. **Jetzt abgleichen** holt sofort den neuesten Stand.
 
-**Abmelden …** trennt das Gerät jederzeit vom Verein. Die Daten bleiben auf dem Gerät, es gleicht nur nicht mehr ab.
+**Abmelden …** trennt das Gerät jederzeit vom Verein. Die Daten bleiben auf dem Gerät, es gleicht nur nicht mehr ab. Dein Zugang beim Verein bleibt dabei bestehen; ganz weg ist er erst mit [Zugang löschen](#zugang-oder-verein-löschen).
 
 Wartet ein neues Gerät auf die Bestätigung, erscheint nach Ablauf von selbst ein neuer Code; **Neuer Code** holt sofort einen.
+
+## Zugang oder Verein löschen
+
+Ganz unten in **Einstellungen → Synchronisierung** steht **Zugang löschen**, auf Desktop, iPhone und Android.
+
+- **Zugang löschen …** löscht dich beim Sync-Dienst: deinen Zugang, alle deine Geräte, dein [Kalender-Abo](Kalender#kalender-abonnieren) und deine privaten Einträge. Die Admins sehen dich danach nicht mehr in der Nutzerliste, dein Wiederherstellungsschlüssel gilt nicht mehr. Die Vereinsdaten auf deinem Gerät bleiben, die App arbeitet allein weiter. Um wieder mitzumachen, brauchst du einen neuen Code von einem Admin.
+  - Bist du der **einzige Nutzer**, wird dabei der ganze Verein beim Sync-Dienst gelöscht.
+  - Bist du der **einzige Admin** und es gibt noch andere Nutzer, geht das erst, wenn ein anderer Nutzer die Gruppe **Admin** hat, oder du löschst den ganzen Verein.
+- **Verein aus der Synchronisierung löschen …** (nur Admins) löscht alles, was der Verein beim Sync-Dienst hat: Mitglieder, Termine, Planung, Ergebnisse, alle Nutzer und ihre Geräte. Zur Bestätigung den Namen des Vereins eingeben. Alle Geräte werden sofort abgemeldet; was auf ihnen liegt, bleibt dort.
+
+<img src="images/ios-zugang-loeschen.jpg" width="300" alt="Zugang löschen auf dem iPhone">
+
+Beides lässt sich nicht rückgängig machen. Beim Sync-Dienst verschwinden die Daten sofort. Nur Sicherungen, die der Betreiber des Dienstes vorher angelegt hat, können sie noch enthalten.
 
 ## Private Daten
 

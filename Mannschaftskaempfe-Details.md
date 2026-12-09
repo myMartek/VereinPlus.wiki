@@ -8,7 +8,12 @@ Jede Zeile ist eine Partie: Spieler, Saison, Mannschaft, Brett, Punkte, DWZ des 
 
 ## Ergebnisse aus einer Datei
 
-Eine Excel- oder CSV-Datei braucht mindestens Spielername, Jahr und Punkte. Mannschaft, Brett und DWZ des Gegners sind dazu möglich. Die App übernimmt nur, was noch fehlt. Gleich ist ein Ergebnis, wenn Spieler, Saison, Mannschaft, Brett, Punkte und Gegner-DWZ übereinstimmen. Stehen zwei gleiche Partien in der Datei, zählt die App sie einzeln.
+Eine Excel- oder CSV-Datei braucht mindestens Spielername, Jahr und Punkte. Mannschaft, Brett und DWZ des Gegners sind dazu möglich; die Spalte DWZ gilt als DWZ des Gegners. Vor dem Import wählst du die Jahre (mit „Alle“ und „Keine“) und eine von zwei Arten:
+
+- **Fehlende ergänzen:** Die App übernimmt nur, was noch fehlt.
+- **Gewählte Jahre ersetzen:** Die Ergebnisse der gewählten Jahre werden durch die aus der Datei ersetzt.
+
+ Gleich ist ein Ergebnis, wenn Spieler, Saison, Mannschaft, Brett, Punkte und Gegner-DWZ übereinstimmen. Stehen zwei gleiche Partien in der Datei, zählt die App sie einzeln.
 
 ## Ergebnisse vom Ergebnisdienst
 

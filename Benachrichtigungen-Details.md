@@ -68,7 +68,7 @@ Sobald bei einer eigenen, gemerkten Begegnung ein Endstand steht, holt der Diens
 ## Wer die Nachricht bekommt
 
 - Jedes Gerät meldet dem Dienst seine Schalter selbst.
-- **iPhone und iPad** bekommen eine Push-Nachricht über Apple, auch wenn die App zu ist.
+- **iPhone und iPad** bekommen eine Push-Nachricht über Apple, **Android-Handys** über Google, auch wenn die App zu ist.
 - **Mac und Windows** bekommen sie nur, solange die App läuft und mit dem Dienst verbunden ist. Was in der Zwischenzeit kam, wird nicht nachgeliefert.
 - Der ganze Ablauf läuft nur für Vereine aus Landesverbänden, deren Ergebnisdienst die App kennt, und nur, solange **Spielpläne automatisch abrufen** an ist.
 

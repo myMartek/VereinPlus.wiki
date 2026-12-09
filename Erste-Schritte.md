@@ -32,17 +32,17 @@ Arbeiten mehrere Personen oder Geräte mit den Vereinsdaten, geht es weiter unte
 
 ## Der Aufbau der App
 
-Links steht die Navigation, rechts der Inhalt. Mit **Cmd+K** (Mac) bzw. **Strg+K** (Windows) durchsuchst du alles: Mitglieder, Seiten, Spieler.
+Links steht die Navigation, rechts der Inhalt. Mit **Cmd+K** (Mac) bzw. **Strg+K** (Windows) durchsuchst du alles: Mitglieder, Spieler, eigene Spiele aus dem Spielplan und Seiten.
 
 ![Die Mitgliederliste](images/mitglieder.jpg)
 
 ## Die Anleitung in der App
 
-Diese Anleitung steht auch in der App: am Desktop unter **Anleitung** in der Seitenleiste, am iPhone und unter Android unter **Mehr › Anleitung**. Das **?** oben rechts auf jeder Seite springt direkt zur passenden Stelle. Einmal geöffnete Seiten gibt es auch ohne Netz.
+Diese Anleitung steht auch in der App: am Desktop unter **Anleitung** in der Seitenleiste, am iPhone und unter Android unter **Mehr › Anleitung**. Das **?** oben rechts auf jeder Seite springt direkt zur passenden Stelle; auf dem iPhone steht es bei manchen Seiten als „Anleitung zu dieser Seite“ im Menü „…“, unter Android geht es über **Mehr › Anleitung**. Einmal geöffnete Seiten gibt es auch ohne Netz.
 
 ## Ausprobieren ohne echte Daten
 
-Wer die App erst kennenlernen will, kann einen erfundenen Beispielverein anlegen (dafür braucht es Node.js):
+Wer die Desktop-App erst kennenlernen will, kann einen erfundenen Beispielverein anlegen. Das Skript liegt im Quellcode und braucht Node.js:
 
 ```bash
 node scripts/demo-data.mjs ~/Desktop/demo-verein

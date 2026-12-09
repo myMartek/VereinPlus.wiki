@@ -12,7 +12,7 @@ Der Ergebnisdienst hat keine offene Schnittstelle. Die App liest seine öffentli
 4. **Mannschaftsmeldungen:** erst die eigenen, dann die der anderen Mannschaften in euren Ligen. Eine Meldung zählt nur, wenn ihre Spielzeit zur Liga passt.
 5. **Spielstätten:** von der Vereinsseite jedes Heimvereins und vom eigenen Verein.
 6. **Spielberichte aller Mannschaften der Liga**, aber nur, wenn die Ligadaten schon einmal geladen wurden (über „Ligadaten abrufen“ in der Gegner-Vorschau oder im Ligavergleich der [Statistiken](Statistiken)).
-7. Zum Schluss prüft die App die laufende Saison auf neue Einzelergebnisse des eigenen Vereins und bietet sie zum Übernehmen an. Mehr dazu unter [Mannschaftskämpfe: Details](Mannschaftskaempfe-Details).
+7. Zum Schluss prüft die App die laufende Saison auf neue Einzelergebnisse des eigenen Vereins und bietet sie zum Übernehmen an; auf dem Handy erscheint ein Hinweis mit dem Knopf „Zu den Mannschaftskämpfen“. Mehr dazu unter [Mannschaftskämpfe: Details](Mannschaftskaempfe-Details).
 
 Schlägt der Abruf fehl, bleibt der letzte gute Stand stehen. Fehlt nur eine Meldung oder eine Vereinsseite, läuft alles andere normal weiter.
 
@@ -52,7 +52,7 @@ Innerhalb einer Gruppe gilt: niedrigere Mannschaftsnummer zuerst, dann niedriger
 
 ### Der Vorschlag
 
-In Rangfolge kommen alle, die zugesagt haben, und Stammspieler ohne Antwort. Wer absagt, fällt heraus. Ersatz und weitere Mitglieder rücken erst mit einer Zusage nach. Die ersten so vielen, wie es Bretter gibt, bilden den Vorschlag.
+In Rangfolge kommen alle, die zugesagt haben, und Stammspieler ohne Antwort. Wer absagt, fällt heraus. Ersatz und weitere Mitglieder rücken erst mit einer Zusage nach. Die ersten so vielen, wie es Bretter gibt, bilden den Vorschlag. Jede Zeile zeigt die Passnummer (Mitgliedsnummer beim Verband) und ob der Spieler **zugesagt** hat oder noch **offen** ist.
 
 **Beispiel** für den SC Musterstadt 2 an vier Brettern:
 

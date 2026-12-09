@@ -28,10 +28,10 @@ Startet eine neue Code-Version nicht sauber, nimmt die App beim nächsten Start 
 Ja. Mitglieder, Listen, Statistiken, Spielpläne und auch die FIDE-Partien liegen auf dem Gerät. Nur zum Abrufen neuer DWZ, Spielpläne, Karten und Updates braucht sie Netz. Mit Synchronisierung gehen Änderungen raus, sobald wieder Netz da ist.
 
 **Wie ziehe ich auf einen neuen Rechner um?**
-Ohne Synchronisierung: den [Speicherort](Einstellungen#daten) auf den neuen Rechner kopieren und dort mit **Speicherort ändern… → Vorhandene verwenden** wählen. Mit Synchronisierung: auf dem neuen Rechner einfach **Mit meinem Verein verbinden**.
+Ohne Synchronisierung: den [Speicherort](Einstellungen#daten) auf den neuen Rechner kopieren und dort mit **Speicherort ändern… → Vorhandene verwenden** wählen. Mit Synchronisierung: auf dem neuen Rechner **Einstellungen → Synchronisierung** öffnen und den Code von einem Admin bestätigen lassen (oder selbst, als weiteres eigenes Gerät).
 
 **Ich habe etwas versehentlich gelöscht.**
-Unter **Einstellungen → Automatisches Backup** einen früheren Stand wählen. Die App zeigt vorher, was sich ändert, und sichert den jetzigen Stand.
+Unter **Einstellungen → Automatisches Backup** einen früheren Stand wählen. Die App zeigt vorher, was sich ändert, und sichert den jetzigen Stand. Mit Synchronisierung braucht das Zurückspielen das Recht „Nutzer und Berechtigungsgruppen verwalten“, und alle Geräte übernehmen den Stand.
 
 ## Spielbetrieb
 

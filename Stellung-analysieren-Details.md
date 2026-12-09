@@ -12,7 +12,7 @@ Diese Seite ergänzt [Stellung analysieren](Stellung-analysieren) für alle, die
 | Varianten | die **3** besten Fortsetzungen |
 | Suchtiefe | bis **Tiefe 22**, dann hält Stockfish an |
 
-Desktop und iPhone nutzen dieselbe Engine und dieselben Einstellungen.
+Desktop, iPhone, iPad und Android nutzen dieselbe Engine und dieselben Einstellungen.
 
 ## Was „Tiefe“ heißt
 

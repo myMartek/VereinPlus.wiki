@@ -76,7 +76,7 @@ Die Tabelle zeigt alle Spieler der Liste, sortiert nach DWZ, bei Gleichstand nac
 | Wöchentlich (Voreinstellung) | 7 Tage |
 | Monatlich | 30 Tage |
 
-Die App prüft das kurz nach dem Start und danach stündlich, solange sie offen ist. Der Zeitplan gilt nur für dieses Gerät.
+Die App prüft das kurz nach dem Start; am Desktop danach stündlich, solange sie offen ist. Der Zeitplan gilt nur für dieses Gerät.
 
 Im gemeinsamen Verein ruft nur ab, wer das Recht „DWZ beim Schachbund abrufen“ hat. Alle anderen bekommen die neuen Zahlen über die Synchronisierung.
 

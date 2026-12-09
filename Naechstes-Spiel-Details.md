@@ -2,7 +2,7 @@
 
 Diese Seite ergänzt [Nächstes Spiel](Naechstes-Spiel) für alle, die genauer wissen wollen, wie die App rechnet.
 
-Desktop, iPhone und iPad rechnen hier mit denselben Regeln.
+Desktop, iPhone, iPad und Android rechnen hier mit denselben Regeln.
 
 ## Welche Spiele für dich zählen
 

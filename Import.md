@@ -10,6 +10,8 @@ Mitglieder kommen aus **Excel** oder **CSV** in die App, etwa aus einer bisherig
 
 Die Datei selbst wird nicht verändert und nicht verschickt. Vor dem Import legt die App eine Sicherung an.
 
+Mit Synchronisierung braucht der Mitglieder-Import das Recht „Mitglieder anlegen, ändern und löschen“, die Termine aus einer PDF das Recht „Termine anlegen und ändern“. Fehlt beides, ist kein Import möglich.
+
 ## Termine aus einer PDF
 
 ![Vorschau beim Import von Terminen](images/import-termine.jpg)

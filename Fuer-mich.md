@@ -6,13 +6,15 @@
 
 ## Was du siehst
 
-- **Stufe:** Für jede Partie gibt es Erfahrung (Sieg 30, Remis 15, Niederlage 5) und für jedes Achievement 50 dazu. Daraus wächst deine Stufe von „Bauer“ über „Springer“, „Turm“ und „Dame“ bis „Legende“. Der Balken zeigt, wie viel bis zur nächsten Stufe fehlt.
+- **Stufe:** Für jede Partie gibt es Erfahrung (Sieg 30, Remis 15, Niederlage 5) und für jede erreichte Stufe eines Achievements 50 dazu. Daraus wächst deine Stufe in zehn Schritten: Bauer, Springer, Läufer, Turm, Dame, König, Meister, Internationaler Meister, Großmeister und Legende. Bei den Stufen 1, 3, 6 und 10 gibt es zusätzlich einen Meilenstein. Der Balken zeigt, wie viel bis zur nächsten Stufe fehlt.
 - **Nächstes Spiel:** dein nächster Einsatz mit Gegner, Brett und Farbe; ein Klick oder Tippen öffnet [Nächstes Spiel](Naechstes-Spiel).
 - **Ich im Verein:** DWZ und Elo, deine Mannschaft mit Brett, die Vereinsjahre und wie lange es noch bis zum nächsten Jubiläum ist.
 - **Saison und Karriere:** Spiele, Bilanz (Siege–Remis–Niederlagen), Punkte, Leistung und dein Rang nach Leistung in der Saison – derselbe Rang wie unter [Statistiken](Statistiken). Für die Karriere dazu die Zahl der Spielzeiten und die längste Siegesserie.
 - **DWZ-Verlauf:** deine Wertung über alle Auswertungen.
 - **Letzte Partien:** Datum, Mannschaft, Brett und Ergebnis.
 - **Statistik:** Leistung und Quote je Saison sowie die Bilanz nach Saison, Brett und Mannschaft – wie beim Öffnen eines Spielers.
+- **Aktuelle Serie:** ab 2 Siegen in Folge „n Siege in Folge“, sonst ab 3 Partien ohne Niederlage „n Partien ungeschlagen“.
+- **Offene Antworten:** Fehlt deine Zu- oder Absage für kommende Spiele, erscheint der Hinweis „n Spiele ohne deine Zu- oder Absage“; wer die Spielpläne sehen darf, kommt mit einem Klick dorthin.
 - **Achievements:** Medaillen in Bronze, Silber, Gold und Platin.
 
 ## Achievements

@@ -11,6 +11,8 @@
 
 Ab wie vielen Partien eine Leistung zählt und ab wann sie grau erscheint, steht in den Einstellungen.
 
+**PDF…** speichert die gezeigte Ansicht mit allen Filtern; auf iPhone und Android über das Drucken-Menü.
+
 🔍 [Details: wie die App rechnet](Statistiken-Details)
 
 ➡️ [FIDE-Partien und Gegnerprofil](FIDE-Partien)

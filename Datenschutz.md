@@ -16,16 +16,20 @@ Die App holt öffentliche Daten. **Mitgliederdaten schickt sie an keinen dieser 
 | Dienst | Wofür |
 |---|---|
 | Deutscher Schachbund (`schachbund.de`) | DWZ-Liste und Vereinssuche |
-| Ergebnisdienst des Landesverbands (`*.liga.nu`) | Spielpläne, Tabellen, Spielberichte |
+| Ergebnisdienst des Landesverbands (`*.liga.nu`) | Spielpläne, Tabellen, Spielberichte, Mannschaftsmeldungen |
 | OpenStreetMap | Adressen der Spielstätten und Kartenbilder |
-| GitHub | Updates; Stockfish, nur nach Rückfrage |
+| GitHub | Updates, die Anleitung in der App (aus dem Wiki); Stockfish, nur nach Rückfrage |
 | Sync-Dienst | Synchronisierung und FIDE-Partien, nur wenn eingerichtet |
 
 ## Benachrichtigungen
 
-- Wer Benachrichtigungen einschaltet, hinterlegt beim Sync-Dienst seine Schalter und bei iPhone und iPad eine **Push-Kennung**: die Adresse des Geräts bei Apples Push-Dienst. Sie verrät keinen Namen, gehört aber zu einem Gerät. Wird das Gerät abgemeldet, ist sie weg.
-- Die Nachrichten laufen über **Apple**. Sie enthalten nur öffentliche Verbandsdaten: Mannschaften, Ergebnisse, Tabellenplatz. Keine Spielernamen, keine Mitgliederdaten.
+- Wer Benachrichtigungen einschaltet, hinterlegt beim Sync-Dienst seine Schalter und bei iPhone, iPad und Android eine **Push-Kennung**: die Adresse des Geräts bei Apples Push-Dienst bzw. bei Google (Firebase Cloud Messaging). Sie verrät keinen Namen, gehört aber zu einem Gerät. Wird das Gerät abgemeldet, ist sie weg.
+- Die Nachrichten laufen über **Apple** (iPhone, iPad) bzw. **Google** (Android). Sie enthalten nur öffentliche Verbandsdaten: Mannschaften, Ergebnisse, Tabellenplatz. Keine Spielernamen, keine Mitgliederdaten.
 - Der Sync-Dienst ruft dafür selbst beim Ergebnisdienst des Verbands ab, wie sonst die App.
+
+## Kalender-Abo
+
+Wer den [Kalender abonniert](Kalender#kalender-abonnieren), bekommt einen Link mit einem langen, zufälligen Schlüssel. Der Sync-Dienst liefert darüber ohne Anmeldung genau die Einträge, die dieser Nutzer in der App sieht, also bei entsprechenden Rechten auch Geburtstage und Jubiläen. Den Link daher nicht weitergeben; **Neuen Link erstellen** macht den alten ungültig, **Abo beenden** löscht ihn.
 
 ## Partien
 

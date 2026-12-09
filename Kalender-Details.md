@@ -41,16 +41,19 @@ Der Kalender zählt Vereinsjubiläen genauso wie die [Ehrungen](Ehrungen-Details
 - **Jede Woche** wiederholt einen Termin im Abstand von sieben Tagen bis zum Datum unter „Bis“. Ist „Bis“ leer, endet die Reihe ein Jahr nach dem ersten Termin.
 - Ein Klick auf einen Termin öffnet ihn zum Bearbeiten. Ein Doppelklick auf einen Tag legt dort einen neuen an. Beides geht nur mit dem Recht, den Kalender zu bearbeiten.
 
-## Liste der eigenen Termine
+## Die Liste
 
-- Die Liste zeigt nur eigene Termine, keine Spiele, Geburtstage oder Jubiläen.
-- **Kommende** sind alle Termine ab heute. Eine wöchentliche Reihe zählt dazu, solange ihr letzter Tag nicht vorbei ist; sie steht als eine Zeile mit „ab …“ und „jede Woche bis …“.
-- **Vergangene** stehen mit dem jüngsten zuerst, **Alle** nach Datum.
-- Die Suche findet Titel, Ort, Notiz und Datum (etwa „14.01.“). Groß- und Kleinschreibung zählen nicht.
-- Ein Klick auf eine Zeile öffnet den Termin zum Bearbeiten.
-- Der Haken in der Kopfzeile wählt alle gezeigten Termine. „Löschen…“ fragt nach und nennt die ersten Termine beim Namen.
+- Die Liste zeigt alle Einträge des gewählten **Jahres**, nach Monaten geordnet: Spiele, eigene Termine, Geburtstage und Jubiläen, je nachdem, welche Arten eingeblendet sind. Neben dem Jahr steht die Zahl der Einträge.
+- Zur Auswahl steht jedes Jahr vom frühesten bis zum spätesten Termin oder Spiel, dazu immer das laufende. Im laufenden Jahr springt die Liste zum ersten Eintrag ab heute, heutige Einträge sind hervorgehoben.
+- Eine wöchentliche Reihe steht mit jedem einzelnen Tag in der Liste, darunter „jede Woche bis …“.
+- Die Suche findet Titel, die Zeile darunter (bei Terminen die Notiz, bei Spielen die Liga, bei Geburtstagen etwa „wird 50“), Ort und Datum (etwa „14.01.“). Groß- und Kleinschreibung zählen nicht.
+- Ein Klick auf einen eigenen Termin öffnet ihn zum Bearbeiten, ein Spieltag führt zu den Spielplänen.
+- Nur eigene Termine haben einen Haken. Der Haken in der Kopfzeile wählt alle gezeigten eigenen Termine. „Löschen…“ fragt nach und nennt die ersten Termine beim Namen; bei einer wöchentlichen Reihe geht die ganze Reihe.
 - Vor dem Löschen mehrerer Termine legt die App den Stand von vorher im Datenordner unter „backups“ ab (Datei „termine-…-loeschen.json“).
+- **Exportieren** in der Liste schreibt genau das gewählte Jahr mit den gewählten Arten in die Kalenderdatei.
 - Bearbeiten und Löschen gehen nur mit dem Recht, den Kalender zu bearbeiten.
+
+Auf iPhone, iPad und Android legt **Termin** (+) einen neuen Termin an: im Monat am gewählten Tag, in der Liste ab heute. Langes Drücken auf einen Tag im Monat legt dort einen neuen an, als Ersatz für den Doppelklick am Desktop. Auf dem iPhone wischt man über einen Termin oder drückt lange darauf, um ihn zu bearbeiten oder zu löschen. Unter Android öffnet langes Drücken im Monat ein Menü; in der Liste startet es, wie der Knopf **Auswählen**, die Mehrfachauswahl.
 
 ## Reihenfolge und Anzeige
 

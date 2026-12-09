@@ -50,6 +50,8 @@ Beide Schwellen stellst du unter *Einstellungen → Leistungszahl* ein. Gezählt
 
 Vorgabe ist für beide 3, also keine graue Stufe. Erlaubt sind Werte von 1 bis 99.
 
+Steht statt der Leistung ein „–“, zeigt die Maus darüber, wie viele gewertete Partien noch fehlen. Unter der Rangliste steht, bei wie vielen Spielern es noch nicht reicht.
+
 ## Ranglisten
 
 - **Saison:** alle Partien der gewählten Saison. Vorsortiert nach Leistung. **+/− DWZ** ist die Leistung minus die aktuelle DWZ des Mitglieds.

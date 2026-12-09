@@ -17,15 +17,15 @@ Die App für Android hat dieselben Seiten wie die App für iPhone und iPad, ange
 
 Auf dem Startbildschirm heißt die App **Verein+**.
 
-Die APK aktualisiert sich nicht selbst: Für eine neue Version die neue APK genauso installieren, Daten und Einstellungen bleiben dabei erhalten. Sobald die App bei Google Play ist, kommen Updates von dort. **Wechsel von der APK zu Google Play:** Die APK-Version erst deinstallieren, dann aus Google Play installieren – Android lässt die beiden nicht übereinander installieren. Mit [Synchronisierung](Synchronisierung) holt sich die App danach alles vom Sync-Dienst; ohne sie vorher ein Backup teilen (**Mehr › Einstellungen › Automatisches Backup**).
+Die APK aktualisiert sich nicht selbst: Für eine neue Version die neue APK genauso installieren, Daten und Einstellungen bleiben dabei erhalten. Sobald die App bei Google Play ist, kommen Updates von dort. **Wechsel von der APK zu Google Play:** Die APK-Version erst deinstallieren, dann aus Google Play installieren – Android lässt die beiden nicht übereinander installieren. Mit [Synchronisierung](Synchronisierung) holt sich die App danach alles vom Sync-Dienst; ohne sie gehen die Daten der APK-Version verloren: Ein geteiltes Backup (**Mehr › Einstellungen › Automatisches Backup › Neuestes Backup teilen …**) liest Android nicht wieder ein, es taugt nur als Sicherung, etwa für den Desktop.
 
 ## Aufbau
 
-Unten stehen die Reiter **Übersicht**, **Nächstes Spiel**, **Für mich**, **Mitglieder** und **Mehr**. Unter **Mehr** liegen alle übrigen Seiten, etwa Spielpläne, DWZ, Mannschaftskämpfe, Statistiken, FIDE-Partien, Kalender, Ehrungen, Listen, Import, Einstellungen und diese Anleitung. Die Lupe oben in **Mehr** sucht über alles. Die **Zurück**-Geste schließt Detailseiten und Dialoge.
+Unten stehen die Reiter **Übersicht**, **Nächstes Spiel**, **Für mich**, **Mitglieder** und **Mehr**. Fehlt einer Person das Recht für eine dieser Seiten, rückt **Spielpläne** nach. Unter **Mehr** liegen alle übrigen Seiten, etwa Spielpläne, DWZ, Mannschaftskämpfe, Statistiken, FIDE-Partien, Kalender, Ehrungen, Listen, Import, Einstellungen und diese Anleitung. Die Lupe oben in **Mehr** sucht über alles. Die **Zurück**-Geste schließt Detailseiten und Dialoge.
 
 ## Mit dem Verein verbinden
 
-Wie am iPhone: unter **Mehr → Einstellungen → Synchronisierung** auf **Mit meinem Verein verbinden** tippen; der Rest steht unter [Synchronisierung](Synchronisierung).
+Wie am iPhone: **Mehr → Einstellungen → Synchronisierung** öffnen, dort steht der Code für den Admin; der Rest steht unter [Synchronisierung](Synchronisierung).
 
 ## Brett und Züge
 
@@ -41,10 +41,12 @@ Unter **Mehr › Einstellungen › Benachrichtigungen** lassen sich Nachrichten 
 
 ## Kalender
 
-Unter **Mehr › Kalender › Teilen-Symbol › Mit Handy-Kalender abgleichen** trägt die App Spieltage, Termine, Geburtstage und Jubiläen in einen eigenen Kalender auf dem Handy ein und hält ihn aktuell. Android fragt dafür einmal nach dem Zugriff auf den Kalender. Der Kalender liegt unter einem eigenen Konto **Verein+** nur auf dem Handy. **In Google Kalender einmal einschalten:** oben rechts auf das eigene Profilbild tippen und **Verein+** aktivieren.
+Unter **Mehr › Kalender › Teilen-Symbol › Mit Handy-Kalender abgleichen** trägt die App Spieltage, Termine, Geburtstage und Jubiläen in einen eigenen Kalender auf dem Handy ein und hält ihn aktuell; den **Namen des Kalenders** wählst du selbst. Android fragt dafür einmal nach dem Zugriff auf den Kalender. Der Kalender liegt unter einem eigenen Konto **Verein+** nur auf dem Handy. **In Google Kalender einmal einschalten:** oben rechts auf das eigene Profilbild tippen und **Verein+** aktivieren.
+
+Im selben Menü liegen **Kalenderdatei teilen …** und, mit Synchronisierung, **Kalender abonnieren …**, siehe [Kalender abonnieren](Kalender#kalender-abonnieren).
 
 ## Drucken und PDF
 
-Listen, Urkunden und Auswertungen gehen über den Druckdialog von Android an einen Drucker oder mit **Als PDF speichern** in eine Datei. **Als PDF teilen …** gibt die Datei direkt an Mail, Messenger oder Drive weiter.
+Listen, Urkunden und Auswertungen gehen über den Druckdialog von Android an einen Drucker oder mit **Als PDF speichern** in eine Datei. **Als PDF teilen …** gibt die Datei direkt an Mail, Messenger oder Drive weiter. Unter Listen & Druck gibt es zusätzlich **Als Excel teilen …** und **Als CSV teilen …**. Im Planer stehen **Aufstellung kopieren** und **Aufstellung teilen …**, im Spielbericht **Im Ergebnisdienst öffnen**.
 
 ➡️ [Synchronisierung](Synchronisierung)

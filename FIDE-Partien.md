@@ -14,8 +14,9 @@ Der Sync-Dienst behält nur Partien von Spielern mit FIDE-ID aus deinen Ligen. D
 ## Die Spielerliste
 
 - **Filter** nach Liga, Verein, Mannschaft und Name.
-- **Sortieren** über die Spaltenköpfe (Name, Verein, DWZ, Elo, Partien), auf dem iPhone über das Sortiermenü. Ein zweiter Klick dreht die Richtung.
+- **Sortieren** über die Spaltenköpfe (Name, Verein, DWZ, Elo, Partien), auf iPhone und Android über das Sortiermenü. Ein zweiter Klick dreht die Richtung.
 - Es erscheinen nur Spieler, zu denen Partien bekannt sind.
+- Oben steht der **Stand** der Partien auf dem Gerät. **Aktualisieren** holt neue Partien vom Sync-Dienst. Admins haben dazu **Jetzt prüfen** (mobil „Partiendienst jetzt prüfen“): Der Dienst liest dann seine Quellen neu ein, das dauert einige Minuten.
 
 ## Das Gegnerprofil
 

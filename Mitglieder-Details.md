@@ -48,7 +48,7 @@ Die Mannschaft kommt aus der Mannschaftsmeldung im geladenen Spielplan. Gibt es 
 
 ## Sortieren
 
-- Ein Klick auf einen Spaltenkopf sortiert, ein zweiter dreht die Richtung um.
+- Ein Klick auf einen Spaltenkopf sortiert, ein zweiter dreht die Richtung um. Auf iPhone und Android geht das über **Mehr › Sortieren**; dort liegt auch der **Verteiler …**.
 - Am Anfang sortiert die Liste nach Name. Die DWZ sortiert beim ersten Klick absteigend, alles andere aufsteigend.
 - Leere Werte stehen immer am Ende, egal in welche Richtung.
 - Bei Gleichstand entscheidet der Name.

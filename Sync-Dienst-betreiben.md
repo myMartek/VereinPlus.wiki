@@ -27,7 +27,8 @@ npm run build:server && docker build -f server/Dockerfile -t mitglieder-sync ser
 | `GAMES_PCLOUD_LINK` | leer | Öffentlicher pCloud-Ordner mit der Datei der LumbrasGigabase; leer: ohne sie |
 | `GAMES_LICHESS` | `1` | `0` schaltet die Übertragungen auf Lichess als Partienquelle aus |
 | `SCHEDULE_AUTO` | `1` | `0` schaltet den Spielplan-Dienst ab (Abruf beim Verband und Benachrichtigungen) |
-| `APNS_KEY_FILE`, `APNS_KEY_ID`, `APNS_TEAM_ID`, `APNS_TOPIC` | leer | Schlüssel aus dem Apple-Entwicklerkonto für Push an iPhone und iPad; ohne gibt es Mitteilungen nur am Desktop |
+| `APNS_KEY_FILE`, `APNS_KEY_ID`, `APNS_TEAM_ID`, `APNS_TOPIC` | leer | Schlüssel aus dem Apple-Entwicklerkonto für Push an iPhone und iPad; ohne bekommen iPhone und iPad keine Mitteilungen |
+| `FCM_SERVICE_ACCOUNT_FILE` | leer | Dienstkonto-Schlüssel (JSON) des Firebase-Projekts für Push an Android; ohne bekommen Android-Handys keine Mitteilungen |
 
 ## Die App auf den eigenen Dienst zeigen
 

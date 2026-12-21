@@ -32,6 +32,7 @@ Unter **Einstellungen › Benachrichtigungen** stehen eure Mannschaften, jeweils
 
 **Mac und Windows:** Die Nachricht erscheint als Mitteilung des Systems, solange die App läuft.
 
+<!-- app: ergebnisse.bearbeiten -->
 ## Abweichende Ergebnisse bestätigen
 
 Wer das Recht **Ergebnisse eintragen** hat, sieht bei den Spielplänen den Hinweis **„2 Ergebnisse weichen vom Verband ab – prüfen“**. Dort steht für jedes Einzelergebnis, was bei euch steht und was beim Verband:

@@ -6,6 +6,7 @@ Die Daten liegen dafür auf einem **Sync-Dienst**. Jedes Gerät behält zusätzl
 
 Alles dazu steht unter **Einstellungen → Synchronisierung**.
 
+<!-- app: sync.verwalten -->
 ## Den Verein anlegen (einmal)
 
 Der erste, meist der Vorstand oder wer die Mitgliederliste führt, legt den Verein auf dem Sync-Dienst an:
@@ -25,6 +26,7 @@ Der erste, meist der Vorstand oder wer die Mitgliederliste führt, legt den Vere
 
 Ein eigenes zweites Gerät kann jeder Nutzer auch selbst bestätigen; es bekommt dieselben Rechte. Neue Personen nimmt nur ein Admin auf.
 
+<!-- app: sync.ansehen, sync.verwalten -->
 ## Rechte: Berechtigungsgruppen
 
 Was jemand sehen und ändern darf, regeln **Berechtigungsgruppen**:
@@ -38,7 +40,7 @@ Jede Gruppe hat zwei Arten von Rechten:
 
 | Rechte | Bedeutung |
 |---|---|
-| **Seiten** | Je Seite ein Recht: Übersicht, Mitglieder, DWZ, Mannschaftskämpfe, Statistiken, Spielpläne, Kalender, Ehrungen, Listen & Druck, Import. Ohne Recht fehlt die Seite. Immer erreichbar sind Nächstes Spiel, Für mich, FIDE-Partien, die Anleitung und die Einstellungen. |
+| **Seiten** | Je Seite ein Recht: Übersicht, Mitglieder, DWZ, Mannschaftskämpfe, Statistiken, Spielpläne, Kalender, Ehrungen, Listen & Druck, Import. Ohne Recht fehlt die Seite; fehlen alle Seiten einer Gruppe, fehlt auch ihre Überschrift. Immer erreichbar sind Nächstes Spiel, Für mich, FIDE-Partien, die Anleitung und die Einstellungen. |
 | Alle Mitgliederdaten sehen | Sonst nur aktive und passive Mitglieder mit den Angaben der Mitgliederliste |
 | Mitglieder anlegen, ändern und löschen | Auch Import und Übernahme aus der DWZ-Liste |
 | DWZ beim Schachbund abrufen | Ändert nur die DWZ-Angaben |
@@ -58,6 +60,7 @@ Wird das verknüpfte Mitglied auf „abgemeldet“ gesetzt oder gelöscht, verli
 
 Wer „Alle Mitgliederdaten sehen“ nicht hat, bekommt nur aktive und passive Mitglieder mit den Angaben der Mitgliederliste aufs Gerät. Der Sync-Dienst prüft jede Änderung selbst gegen die Rechte; eine veränderte App kommt daran nicht vorbei.
 
+<!-- app: sync.ansehen, sync.verwalten -->
 ## Nutzer verwalten
 
 Admins sehen unter **Einstellungen → Synchronisierung** die Liste aller Nutzer (wer „Nutzer und Berechtigungsgruppen ansehen“ hat, ebenfalls, aber nur lesend) mit **Mitglied im Verein**, **Gruppe** („Aus Funktion“ oder von Hand), Rechten und Zahl der Geräte. Je Nutzer:
@@ -97,6 +100,7 @@ Manches gilt nur für eine Person: etwa **an welchem Brett ich spiele** oder wel
 
 Geht das letzte Gerät eines Nutzers verloren, holt der **Wiederherstellungsschlüssel** den Zugang zurück. Er steht unter **Einstellungen → Synchronisierung**; am besten in einem Passwortmanager ablegen. Auf dem neuen Gerät **Mit Wiederherstellungsschlüssel anmelden** wählen (ganz unten, solange es nicht verbunden ist) und den Schlüssel eingeben. Ein Admin kann den Schlüssel ebenfalls anzeigen und weitergeben. **Neuen Schlüssel erzeugen …** macht den alten ungültig.
 
+<!-- app: sync.verwalten -->
 ## Welcher Sync-Dienst?
 
 Die App spricht mit dem Sync-Dienst, der in ihr hinterlegt ist. Ein Verein, der seinen **eigenen Dienst** betreiben will, baut die App mit seiner Adresse selbst, siehe [Sync-Dienst betreiben](Sync-Dienst-betreiben).

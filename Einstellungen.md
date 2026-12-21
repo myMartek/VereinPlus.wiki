@@ -39,6 +39,7 @@ Die App sichert alle Vereinsdaten und das Logo als ZIP-Datei. Die Prüfung läuf
 
 Auf iPhone und iPad liegen die Backups im Ordner der App, sichtbar in der Dateien-App unter „Auf meinem iPhone“; unter Android im Speicher der App. Einen anderen Ordner wählt man dort nicht. **Neuestes Backup teilen …** kopiert das letzte Backup in einen anderen Ordner oder Cloud-Speicher. Zurückspielen lassen sich nur Backups aus dem Speicher der App; ein geteiltes ZIP liest Android nicht wieder ein.
 
+<!-- app: einstellungen.bearbeiten -->
 ## Verein
 
 - **Verein suchen** füllt Name, Vereinsnummer (ZPS) und Landesverband aus der Vereinsliste des Schachbunds; die Felder lassen sich auch von Hand ausfüllen.
@@ -49,6 +50,7 @@ Auf iPhone und iPad liegen die Backups im Ordner der App, sichtbar in der Dateie
 
 Mit Synchronisierung steht hier auch **Spielpläne automatisch abrufen**: Der Sync-Dienst holt Spielpläne und Ergebnisse selbst, um 5 und 23 Uhr und am Spieltag alle 5 Minuten. Geänderte Ergebnisse übernimmt er erst, wenn jemand sie bestätigt, siehe [Benachrichtigungen](Benachrichtigungen#abweichende-ergebnisse-bestätigen).
 
+<!-- app: einstellungen.bearbeiten -->
 ## Funktionen im Verein
 
 Die Liste der Funktionen (Vorsitzender, Kassenwart, Jugendwart …), die man Mitgliedern geben kann. Über **Neue Funktion** und **Hinzufügen** kommt eine dazu, **Entfernen** nimmt eine aus der Liste; Mitglieder mit dieser Funktion behalten sie. **… aus den Mitgliedern übernehmen** holt Funktionen, die bei Mitgliedern eingetragen sind, aber hier noch fehlen.
@@ -57,10 +59,12 @@ Je Funktion legst du fest, ob sie **im Vorstandsverteiler** steht, also im Verte
 
 Mit Synchronisierung hängt an jeder Funktion eine **Berechtigungsgruppe**. Die **Standardgruppe** bekommen verknüpfte Mitglieder ohne Funktion mit eigener Gruppe. Siehe [Synchronisierung](Synchronisierung#rechte-berechtigungsgruppen).
 
+<!-- app: dwz.abrufen -->
 ## DWZ-Aktualisierung
 
 Wann die App die DWZ-Liste des Schachbunds holt: nur manuell, bei jedem Start, täglich, wöchentlich oder monatlich. Überfälliges holt sie beim Start nach.
 
+<!-- app: einstellungen.bearbeiten -->
 ## Leistungszahl
 
 Ab wie vielen Partien mit bekannter Gegner-DWZ eine Leistung erscheint und unter wie vielen sie grau steht, als Zeichen für eine unsichere Zahl.

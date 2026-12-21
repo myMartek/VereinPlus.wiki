@@ -18,7 +18,7 @@ Mit Synchronisierung holt der Sync-Dienst Spielpläne und Ergebnisse selbst: zwe
 
 **Planen** öffnet den Planer für einen Spieltag:
 
-- Für jeden Spieler **Zusage** oder **Absage** festhalten. Mit Synchronisierung sehen alle sofort den aktuellen Stand.
+- Für jeden Spieler **Zusage** oder **Absage** festhalten: **Ja** wird grün, **?** gelb, **Nein** rot. Mit Synchronisierung sehen alle sofort den aktuellen Stand.
 - Die App **schlägt die Aufstellung vor** – nach Rangfolge der Meldung und den Zusagen.
 - Die **Gegner-Vorschau** zeigt, wer beim Gegner bisher an welchem Brett saß, und den Spielort.
 

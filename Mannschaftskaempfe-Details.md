@@ -6,6 +6,7 @@ Diese Seite ergänzt [Mannschaftskämpfe](Mannschaftskaempfe) für alle, die gen
 
 Jede Zeile ist eine Partie: Spieler, Saison, Mannschaft, Brett, Punkte, DWZ des Gegners und, wenn bekannt, der Spieltag. Die Saison steht mit ihrem Startjahr, „2025“ heißt also 2025/26.
 
+<!-- app: ergebnisse.bearbeiten -->
 ## Ergebnisse aus einer Datei
 
 Eine Excel- oder CSV-Datei braucht mindestens Spielername, Jahr und Punkte. Mannschaft, Brett und DWZ des Gegners sind dazu möglich; die Spalte DWZ gilt als DWZ des Gegners. Vor dem Import wählst du die Jahre (mit „Alle“ und „Keine“) und eine von zwei Arten:
@@ -15,6 +16,7 @@ Eine Excel- oder CSV-Datei braucht mindestens Spielername, Jahr und Punkte. Mann
 
  Gleich ist ein Ergebnis, wenn Spieler, Saison, Mannschaft, Brett, Punkte und Gegner-DWZ übereinstimmen. Stehen zwei gleiche Partien in der Datei, zählt die App sie einzeln.
 
+<!-- app: ergebnisse.bearbeiten -->
 ## Ergebnisse vom Ergebnisdienst
 
 Der Abruf liest alle Begegnungen des Vereins vom 1. Juli bis zum 30. Juni, zu denen es einen Spielbericht gibt.

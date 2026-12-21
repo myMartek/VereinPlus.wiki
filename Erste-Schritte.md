@@ -32,13 +32,15 @@ Arbeiten mehrere Personen oder Geräte mit den Vereinsdaten, geht es weiter unte
 
 ## Der Aufbau der App
 
-Links steht die Navigation, rechts der Inhalt. Mit **Cmd+K** (Mac) bzw. **Strg+K** (Windows) durchsuchst du alles: Mitglieder, Spieler, eigene Spiele aus dem Spielplan und Seiten.
+Links steht die Navigation, rechts der Inhalt. Die Seiten sind in Gruppen geordnet: oben die **Übersicht**, darunter **Ich** (Nächstes Spiel, Für mich), **Verein** (Mitglieder, DWZ, Ehrungen, Kalender), **Spielbetrieb** (Spielpläne, Mannschaftskämpfe, Statistiken, FIDE-Partien) und **Verwaltung** (Listen & Druck, Import), ganz unten Einstellungen und Anleitung. Gibt dein Zugang in einer Gruppe keine Seite frei, fehlt die ganze Gruppe samt Überschrift. Am iPhone und unter Android steht dieselbe Ordnung unter **Mehr**.
+
+Mit **Cmd+K** (Mac) bzw. **Strg+K** (Windows) durchsuchst du alles: Mitglieder, Spieler, eigene Spiele aus dem Spielplan und Seiten.
 
 ![Die Mitgliederliste](images/mitglieder.jpg)
 
 ## Die Anleitung in der App
 
-Diese Anleitung steht auch in der App: am Desktop unter **Anleitung** in der Seitenleiste, am iPhone und unter Android unter **Mehr › Anleitung**. Das **?** oben rechts auf jeder Seite springt direkt zur passenden Stelle; auf dem iPhone steht es bei manchen Seiten als „Anleitung zu dieser Seite“ im Menü „…“, unter Android geht es über **Mehr › Anleitung**. Einmal geöffnete Seiten gibt es auch ohne Netz.
+Diese Anleitung steht auch in der App: am Desktop unter **Anleitung** in der Seitenleiste, am iPhone und unter Android unter **Mehr › Anleitung**. Das **?** oben rechts auf jeder Seite springt direkt zur passenden Stelle; auf dem iPhone steht es bei manchen Seiten als „Anleitung zu dieser Seite“ im Menü „…“, unter Android geht es über **Mehr › Anleitung**. Einmal geöffnete Seiten gibt es auch ohne Netz. Mit Synchronisierung zeigt die App nur die Seiten und Abschnitte, die zu deinem Zugang passen – wer zum Beispiel keine Nutzer verwaltet, sieht dort nichts zur Rechteverwaltung. Hier im Wiki steht immer alles.
 
 ## Ausprobieren ohne echte Daten
 

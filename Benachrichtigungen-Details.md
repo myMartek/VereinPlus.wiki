@@ -58,6 +58,7 @@ Sobald bei einer eigenen, gemerkten Begegnung ein Endstand steht, holt der Diens
 - Ändert sich der Endstand, kommt die Nachricht noch einmal mit *Korrigiert:* vor dem Titel: während der Spieltag beobachtet wird sofort, danach beim nächsten Tageslauf (um 5 oder 23 Uhr), bis 7 Tage nach dem Spieltag.
 - Ein Endstand, der beim Merken des Tages schon da war, löst keine Nachricht aus.
 
+<!-- app: ergebnisse.bearbeiten -->
 ## Abweichende Ergebnisse
 
 - Abweichungen erkennt **nur der Tageslauf** um 5 und 23 Uhr. Am Spieltag übernimmt der Dienst nur neue Ergebnisse.

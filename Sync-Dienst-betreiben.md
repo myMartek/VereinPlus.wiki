@@ -1,3 +1,4 @@
+<!-- app: sync.verwalten -->
 # Sync-Dienst betreiben
 
 Diese Seite ist für Technikinteressierte. Wer die App nur nutzt, braucht sie nicht.

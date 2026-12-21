@@ -16,7 +16,7 @@ Neue Testversionen meldet TestFlight von selbst. Eine Testversion läuft 90 Tage
 
 Unten stehen die Reiter **Übersicht**, **Nächstes Spiel**, **Für mich**, **Mitglieder** und **Mehr**. Fehlt einer Person das Recht für eine dieser Seiten, rückt **Spielpläne** nach; die Gruppe „Mitglied“ sieht dort also Nächstes Spiel, Für mich, Mitglieder und Spielpläne. Unter **Mehr** liegen alle übrigen Seiten in den Gruppen **Spielbetrieb**, **Verein** und **App**, etwa Spielpläne, DWZ, Mannschaftskämpfe, Statistiken, FIDE-Partien, Kalender, Ehrungen, Listen, Import, Einstellungen und die **Anleitung**, dazu die Suche über alles. Auf dem iPad steht die Navigation links wie am Desktop.
 
-Auf dem **aufgeklappten iPhone Duo** steht links eine Seitenleiste mit allen Seiten. Der Knopf oben blendet sie aus; dann zeigt eine schmale Leiste am rechten Rand die Hauptseiten und **Mehr**, und die Suche einer Seite steht oben unter dem Titel.
+Auf dem **aufgeklappten iPhone Duo** steht links eine Seitenleiste mit allen Seiten, in Gruppen wie am Desktop. Der Knopf oben blendet sie aus; dann zeigt eine schmale Leiste am rechten Rand die Hauptseiten und **Mehr**, und die Suche einer Seite steht oben unter dem Titel.
 
 <p>
 <img src="images/ios-uebersicht.jpg" width="250" alt="Übersicht auf dem iPhone">
